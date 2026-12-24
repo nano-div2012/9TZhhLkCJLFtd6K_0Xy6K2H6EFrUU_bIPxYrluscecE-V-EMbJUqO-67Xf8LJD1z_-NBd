@@ -1,6 +1,8 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Apk biasa",
+  "packageName": "com.web2apk.apkbiasaqjyd",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification"
+  ]
 }
